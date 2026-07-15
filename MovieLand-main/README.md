@@ -6,8 +6,6 @@ Movie-land is api based website that is used to search for movies, and display t
 
 ![Movie-land](https://user-images.githubusercontent.com/44284877/180235632-4e08106e-e900-42d0-9860-553f700575ad.png)
 <p align="center">
-    👨‍💻 Website link:
-    <a href="https://movieapp-docker.herokuapp.com/"> Movie-land </a>
 </p>
 
 <p align="center">
